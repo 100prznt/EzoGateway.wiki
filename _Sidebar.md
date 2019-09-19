@@ -1,6 +1,6 @@
-* Hardware
-  * [Partlist](https://github.com/100prznt/EzoGateway/wiki/Partlist)
+* **Hardware**
+  * [Partlist](Partlist)
   * [Setup](Setup)
-* Software
+* **Software**
   * Prepare Windows
   * Install EzoGateway
