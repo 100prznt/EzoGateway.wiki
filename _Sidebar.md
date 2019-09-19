@@ -2,5 +2,6 @@
   * [Partlist](Partlist)
   * [Setup](Setup)
 * **Software**
-  * Prepare Windows
-  * Install EzoGateway
+  * [Prepare Windows](Prepare-Windows)
+  * [Install EzoGateway](Install-EzoGateway)
+  * [Config EzoGateway](Config-EzoGateway)
