@@ -1,1 +1,1 @@
-Setup
+Description of the procedure for setting up the EzoGateway.
