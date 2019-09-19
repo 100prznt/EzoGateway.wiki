@@ -1,0 +1,1 @@
+Installation of the EzoGateway App on the Raspberry Pi.
