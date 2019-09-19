@@ -1,0 +1,1 @@
+List of required components for the EzoGateway.
