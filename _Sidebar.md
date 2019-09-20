@@ -5,3 +5,9 @@
   * [Prepare Windows](Prepare-Windows)
   * [Install](Install-EzoGateway)
   * [Config](Configuration-of-the-EzoGateway)
+* **API Reference**
+  * Sensor info
+  * Sensor calibration
+  * Acquire Measurement
+  * Fetch Measdata
+  * Configuration
