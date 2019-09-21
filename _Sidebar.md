@@ -1,11 +1,11 @@
-#### Hardware
+### Hardware
   * [Partlist](Partlist)
   * [Setup](Setup)
-#### Software
+### Software
   * [Prepare Windows](Prepare-Windows)
   * [Install](Install-EzoGateway)
   * [Config](Configuration-of-the-EzoGateway)
-#### [API Reference](API-Reference)
+### [API Reference](API-Reference)
   * Sensor info
   * Sensor calibration
   * Acquire Measurement
