@@ -8,6 +8,6 @@
 ### [API Reference](API-Reference)
   * Sensor info
   * Sensor calibration
-  * Acquire Measurement
+  * [Acquire Measurement](Acquire-new-Measdata)
   * Fetch Measdata
   * Configuration
