@@ -1,0 +1,1 @@
+Get plain live data from the sensor.
