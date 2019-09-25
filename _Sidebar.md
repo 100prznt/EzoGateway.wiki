@@ -7,7 +7,12 @@
   * [Config](Configuration-of-the-EzoGateway)
 ### [API Reference](API-Reference)
   * Sensor info
-  * Sensor calibration
+  * Sensor
+    * Live
+  * Calibration
+    * PH Sensor
+    * Redox Sensor
+    * Temperature Sensor
   * [Acquire Measurement](Acquire-new-Measdata)
   * Fetch Measdata
   * Configuration
