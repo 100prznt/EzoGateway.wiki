@@ -6,13 +6,13 @@
   * [Install](Install-EzoGateway)
   * [Config](Configuration-of-the-EzoGateway)
 ### [API Reference](API-Reference)
-  * Sensor info
+  * [Sensor Info](Sensor-Info)
   * Sensor
-    * Live
-  * Calibration
+    * [Live](Sensor-Live)
+  * [Calibration](Calibration)
     * [PH Sensor](Calibration#ezo-ph-circuit)
-    * Redox Sensor
-    * Temperature Sensor
+    * [Redox Sensor](Calibration#ezo-orp-circuit)
+    * [Temperature Sensor](Calibration#ezo-rtd-circuit)
   * [Acquire Measurement](Acquire-new-Measdata)
-  * Fetch Measdata
-  * Configuration
+  * [Fetch Measdata](Fetch-Measdata)
+  * [Configuration](Configuration)
