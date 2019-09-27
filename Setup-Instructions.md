@@ -8,7 +8,8 @@ Gemäß [Stückliste](Stückliste) sind die benötigten Komponenten zu beschaffe
 ## 2. Vorbereitung
 ### 2.1 EZO Module auf I2C umstellen
 Die Atlas Scientific EZO Module befinden sich bei Auslieferung im RS232 Kommunikationsmodus, dieser muss umgestellt werden. EzoGateway kommuniziert per I2C mit den Modulen.
-Am einfachsten geht dies mit dem [I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/) von Whitbox Labs. 
+Am einfachsten geht dies mit dem [I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/) von Whitbox Labs.
+* Dokumentation: [I2C Toggler - Documentation](https://www.whiteboxes.ch/docs/i2c-toggler/#/) 
 
 ### 2.2 Windows IoT
 Um das Windows 10 IoT Image auf die SD Karte zu kopieren wird das Tool [Windows 10 IoT Core-Dashboard](https://docs.microsoft.com/de-de/windows/iot-core/downloads) benötigt. Microsoft stellt dieses Tool frei zum Download bereit.
