@@ -10,7 +10,7 @@
 
 ## EXP Tech
 Deutscher Onlineshop für Embedded Systems, SBC und Mikrocontroller
-*[Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.exp-tech.de/module/raspberry-pi/8141/tentacle-t3-fuer-raspberry-pi)
+* [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.exp-tech.de/module/raspberry-pi/8141/tentacle-t3-fuer-raspberry-pi)
 * [Atlas Scientific - EZO™ pH Circuit](https://www.exp-tech.de/zubehoer/labor/chemie/6134/ezo-ph-circuit-schaltung-zur-messung-des-ph-werts)
 * [Atlas Scientific - EZO™ ORP Circuit](https://www.exp-tech.de/zubehoer/labor/chemie/6135/ezo-orp-circuit-schaltung-zur-messung-des-redoxpotentials)
 * [Atlas Scientific - EZO™ RTD Circuit](https://www.exp-tech.de/module/sonstige/7118/ezo-rtd-temperature-circuit-schaltung-zur-temperaturmessung)
