@@ -20,7 +20,7 @@ TODO! Image auf SD-Karte brennen
 Der Aufbau umfasst lediglich das Zusammenstecken von Raspberry Pi, [Tentacle T3](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/) und den EZO Modulen. Zu beachten ist hierbei, dass das pH und ORP Modul auf den ersten beiden Steckplätzen (links und mitte) des [Tentacle T3](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/) sitzen. Das RTD Modul kommt auf Steckplatz 3 (rechts).
 
 ## 4. Systemeinrichtung
-### 4.1 Windows Installation auf Raspberry Pi abschließen (Netzwerk einrichten)
+### 4.1 Windows Installation abschließen
 ### 4.2 EzoGateway App übertragen
 
 ## 5. EzoGateway einrichten
