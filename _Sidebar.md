@@ -1,4 +1,4 @@
-### [Step by Step Instructions](Step-by-Step-Instructions)
+### [Setup Instructions](Setup-Instructions)
 
 ### Hardware
   * [Partlist](Partlist)
