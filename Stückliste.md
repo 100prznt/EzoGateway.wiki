@@ -1,3 +1,13 @@
+| Bezeichnung                        | Menge | Info                                                |
+|-----------------------------|--------|-----------------------------------------------------|
+| Raspberry Pi 3B             | 1      |                                                     |
+| Micro SD Speicherkarte      | 1      | 16 GB, Kompatibel mit Windows 10 IoT                |
+| USB Netzteil                | 1      | 5V, 2A                                              |
+| Tentacle T3 (EZO™ HAT)      | 1      | Raspberry Pi HAT für 3 EZO™ Module                  |
+| EZO™ pH Circuit             | 1      |                                                     |
+| EZO™ ORP Circuit            | 1      |                                                     |
+| EZO™ RTD Circuit            | 1      |                                                     |
+
 ## Whitebox Labs
 * [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/)
 * [Atlas Scientific - EZO™ pH Circuit](https://www.whiteboxes.ch/shop/ezo-ph-circuit/)
