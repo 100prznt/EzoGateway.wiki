@@ -1,5 +1,6 @@
 Step by step instructions currently only available in German language.
 
+Alle zur Systemeinrichtung erforderlichen Schritte werden in dieser Anleitung ausführlich beschrieben. Weitere speziellen Kenntnisse werden nicht vorausgesetzt.
 
 ### 1. Vorbereitung
 - Materialbeschaffung
