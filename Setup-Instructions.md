@@ -16,6 +16,6 @@ Step by step instructions currently only available in German language.
 - Windows Installation auf Raspberry Pi abschließen (Netzwerk einrichten)
 - EzoGateway App übertragen
 
-### EzoGateway einrichten
+### 4. EzoGateway einrichten
 - Hardware prüfen
 - Sensoren kalibrieren
