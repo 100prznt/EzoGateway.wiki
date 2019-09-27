@@ -3,7 +3,7 @@ Step by step instructions currently only available in German language.
 Alle zur Systemeinrichtung erforderlichen Schritte werden in dieser Anleitung ausführlich beschrieben. Weitere speziellen Kenntnisse werden nicht vorausgesetzt.
 
 ## 1. Materialbeschaffung
-Gemäß [BOM](partlist) sind die benötigten Komponenten zu beschaffen. In der Stückliste genannte Bezugsquellen sind nicht bindent und eher als Vorschalg zu sehen. Es kann durchaus sein das es Komponenten bei anderen Anbietern günstiger zu haben gibt.
+Gemäß [Stückliste](Stueckliste) sind die benötigten Komponenten zu beschaffen. In der Stückliste genannte Bezugsquellen sind nicht bindent und eher als Vorschalg zu sehen. Es kann durchaus sein das es Komponenten bei anderen Anbietern günstiger zu haben gibt.
 
 ## 2. Vorbereitung
 ### 2.1 EZO Module auf I2C umstellen
