@@ -1,12 +1,17 @@
-| Bezeichnung                        | Menge | Info                                                |
-|-----------------------------|--------|-----------------------------------------------------|
-| Raspberry Pi 3B             | 1      |                                                     |
-| Micro SD Speicherkarte      | 1      | 16 GB, Kompatibel mit Windows 10 IoT                |
-| USB Netzteil                | 1      | 5V, 2A                                              |
-| Tentacle T3 (EZO™ HAT)      | 1      | Raspberry Pi HAT für 3 EZO™ Module                  |
-| EZO™ pH Circuit             | 1      |                                                     |
-| EZO™ ORP Circuit            | 1      |                                                     |
-| EZO™ RTD Circuit            | 1      |                                                     |
+| Bezeichnung                     | Menge  | Info                                                |
+|:--------------------------------|-------:|:----------------------------------------------------|
+| Raspberry Pi 3B                 | 1      |                                                     |
+| Micro SD Speicherkarte          | 1      | 16 GB, Kompatibel mit Windows 10 IoT                |
+| USB Netzteil                    | 1      | 5V, 2A                                              |
+| Tentacle T3 (EZO™ HAT)          | 1      | Raspberry Pi HAT für 3 EZO™ Module                  |
+| EZO™ pH Circuit                 | 1      |                                                     |
+| EZO™ ORP Circuit                | 1      |                                                     |
+| EZO™ RTD Circuit                | 1      |                                                     |
+| pH Elektrode mit BNC Stecker    | 1      |                                                     |
+| Redox Elektrode mit BNC Stecker | 1      |                                                     |
+| PT100 Fühler mit BNC Stecker    | 1      |                                                     |
+
+# Bezugsquellen
 
 ## Whitebox Labs
 * [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/)
