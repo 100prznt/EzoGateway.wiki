@@ -8,8 +8,17 @@
 * [Atlas Scientific - PT-1000 Temperature Probe with BNC](https://www.whiteboxes.ch/shop/pt-1000-temperature-probe-with-bnc/)
 * [Atlas Scientific - I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/)
 
+## EXP Tech
+Deutscher Onlineshop für Embedded Systems, SBC und Mikrocontroller
+*[Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.exp-tech.de/module/raspberry-pi/8141/tentacle-t3-fuer-raspberry-pi)
+* [Atlas Scientific - EZO™ pH Circuit](https://www.exp-tech.de/zubehoer/labor/chemie/6134/ezo-ph-circuit-schaltung-zur-messung-des-ph-werts)
+* [Atlas Scientific - EZO™ ORP Circuit](https://www.exp-tech.de/zubehoer/labor/chemie/6135/ezo-orp-circuit-schaltung-zur-messung-des-redoxpotentials)
+* [Atlas Scientific - EZO™ RTD Circuit](https://www.exp-tech.de/module/sonstige/7118/ezo-rtd-temperature-circuit-schaltung-zur-temperaturmessung)
+* [Atlas Scientific - pH Probe](https://www.exp-tech.de/sensoren/biometrisch/5179/ph-probe-sensor-zur-messung-des-ph-werts)
+* [Atlas Scientific - EZO™ ORP Circuit](https://www.exp-tech.de/sensoren/biometrisch/5178/orp-probe-sensor-zur-messung-des-redoxpotentials)
+* [Atlas Scientific - PT-1000 Temperature Probe with BNC](https://www.exp-tech.de/sensoren/temperatur/7117/pt-1000-probe-temperaturfuehler-mit-bnc-stecker)
+
 ## Amazon
 * [Raspberry Pi 3 Model B](https://amzn.to/2nfqyTq)
 * [SanDisk Ultra 16GB microSDHC Speicherkarte](https://amzn.to/2naYssg)
 * [Offizielles Raspberry Pi 3 Netzteil](https://amzn.to/2nRNqst)
-
