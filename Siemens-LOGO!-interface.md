@@ -16,4 +16,5 @@ Hier sind folgende Einstellungen vorzunehmen:
 Im Feld **IP address of the Siemens LOGO! PLC** ist die IP Adresse der LOGO! einzutragen. Zu beachten ist, dass sich LOGO! und EzoGateway im selben Netz befinden, bzw. eine Kommunikation beider Geräte untereinander möglich ist.
 
 #### VM Adressen der Ein- und Ausgänge
-Für die Interaktion mit der LOGO! Schreibt bzw. Liest das EzoGateway Werte aus dem internen Speicher der LOGO! aus. Für sollche Zwecke ist in der LOGO! ein Speicherbereich von 850 Byte vorgesehen (Adressiert von 0 bis 850).
+Für die Interaktion mit der LOGO! Schreibt bzw. liest das EzoGateway Werte aus dem internen Speicher der LOGO! aus. Für sollche Zwecke ist in der LOGO! ein Speicherbereich von 850 Byte vorgesehen (Adressiert von 0 bis 850).
+Im LOGO! Programm lässt sich auf die Speicherzellen über sogenannte Netzwerk-Blöcke zugreifen. 
