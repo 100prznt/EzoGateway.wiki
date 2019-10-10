@@ -1,5 +1,7 @@
 _Siemens LOGO! interface reference currently only available in German language._
 
+![Measdata displayed on a Siemens LOGO! PLC](https://github.com/100prznt/EzoGateway/blob/master/docu/img/logo-screen.png)
+
 Mit der Siemens LOGO! Schnittstelle können die erfassten Messwerte per Ethernat an einen Siemens LOGO! Kleinsteuerung übertragen werden.
 
 ## Konfiguration
