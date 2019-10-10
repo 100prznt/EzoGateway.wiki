@@ -7,6 +7,7 @@
   * [Prepare Windows](Prepare-Windows)
   * [Install](Install-EzoGateway)
   * [Config](Configuration-of-the-EzoGateway)
+### [LOGO! Interface](Siemens-LOGO!-interface)
 ### [API Reference](API-Reference)
   * [Sensor Info](Sensor-Info)
   * Sensor
