@@ -11,25 +11,30 @@ Aktiviert und Konfiguriert wird die Schnittstelle über die generellen Einstellu
 
 Hier sind folgende Einstellungen vorzunehmen:
 
-### Aktivierung
+## Aktivierung
 Über die Checkbox links neben dem Eintrag **Siemens LOGO! Interface** lässt sich die Schnittstelle aktivieren bzw. deaktivieren.
 
-### IP Adresse
+## IP Adresse
 Im Feld **IP address of the Siemens LOGO! PLC** ist die IP Adresse der LOGO! einzutragen. Zu beachten ist, dass sich LOGO! und EzoGateway im selben Netz befinden, bzw. eine Kommunikation beider Geräte untereinander möglich ist.
 
-### VM Adressen der Ein- und Ausgänge
+## VM Adressen der Ein- und Ausgänge
 Für die Interaktion mit der LOGO! Schreibt bzw. liest das EzoGateway Werte aus dem internen Speicher (Virtual Memory, auch VM) der LOGO! aus. Für sollche Zwecke ist in der LOGO! ein Speicherbereich von 850 Byte vorgesehen (Adressiert von 0 bis 850).
 Im LOGO! Programm lässt sich auf die Speicherzellen über sogenannte Netzwerk-Blöcke zugreifen. Diese Blöcke sind mit den VM Adressen zu parametrieren. Die selben Adressen sind im EzoGateway zu hinterlegen.
 
 Jeder Analogwert belegt 2 Byte, also muss zwischen zwei VM Adressen für Analogwerte mindestens eine Adresse frei bleiben.
 
+### Skalierung
+
 Die Übertragen der Analogwerte erfolgt als Integer mit einer Breite von 16 bit, somit wird ein Wertebereich von -32768 bis 32767 abgedeckt. Deziemalwerte werden vom EzoGateway per Festkomma-Notation skaliert.
 
 | Wert            | Skalierungsfaktor | Wertebereich        |
-|-----------------|-------------------|---------------------|
+|:----------------|:------------------|:--------------------|
 | pH              | 1000              | pH 0 .. 14.00       |
 | Redox Potential | 100               | 0 .. 3276.7 mV      |
 | Temperatur      | 100               | -273.15 .. 54.52 °C |
 
 #### Beispiel Skalierung
-Eine Temperatur von 20,5 °C wird mit dem Faktor 100 skaliert somit ergibt sich ein Integerwert von 2050 welcher an die LOGO! übertragen wird. (20,5 * 100 = 2050)
+Eine Temperatur von 20,5 °C wird mit dem Faktor 100 skaliert somit ergibt sich ein Integerwert von 2050 welcher an die LOGO! übertragen wird. 
+```
+20,5 * 100 = 2050
+```
