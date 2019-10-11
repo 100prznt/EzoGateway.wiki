@@ -58,4 +58,4 @@ Neben den drei Messwerten (pH, Redox Potential, Temperatur) gibt das EzoGateway 
 Neben der VM-Adresse ist die konkrete Bit-Position anzugeben. Die Parametrierung des "Digitalen Netzwerkausgangs" im LOGO! Programm sieht ebenfalls eine Adresse und Bit-Position vor.
 
 ### LOGO! Programm
-Eine detaillierte Beschreibung zur integartion im LOGO! Programm ist im Abschnitt [LOGO! Setup](https://github.com/100prznt/EzoGateway/wiki/LOGO!Soft-Comfort) zu finden.
+Eine detaillierte Beschreibung zur Integration im LOGO! Programm ist im Abschnitt [LOGO! Setup](https://github.com/100prznt/EzoGateway/wiki/LOGO!Soft-Comfort) zu finden.
