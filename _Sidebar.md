@@ -8,6 +8,7 @@
   * [Install](Install-EzoGateway)
   * [Config](Configuration-of-the-EzoGateway)
 ### [LOGO! Interface](Siemens-LOGO!-interface)
+  * [VM addresses](Siemens-LOGO!-interface#vm-adressen-der-ein--und-ausg%C3%A4nge)
   * [LOGO! Setup](LOGO!Soft-Comfort)
 ### [API Reference](API-Reference)
   * [Sensor Info](Sensor-Info)
