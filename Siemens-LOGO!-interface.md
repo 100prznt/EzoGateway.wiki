@@ -38,3 +38,19 @@ Eine Temperatur von 20,5 °C wird mit dem Faktor 100 skaliert somit ergibt sich 
 ```
 20,5 * 100 = 2050
 ```
+### Ausgänge (LOGO! Eingänge)
+Neben den drei Messwerten (pH, Redox Potential, Temperatur) gibt das EzoGateway einen Zählerwert (Secure Counter) aus. Dieser erhöht sich mit jeder Aktualisierung jedes Messwertes. Der Empfänger kann somit prüfen ob eine aktualisierung der Messwerte statt gefunden hat auch dann, wenn der gemessene Wert konstant bleibt.
+
+| Beschreibung    | Konfig. Name        | Datentyp      |
+|:----------------|:--------------------|:--------------|
+| pH Wert         | `pH value`          | WORD (2 byte) |
+| Redox Potential | `redox value`       | WORD (2 byte) |
+| Temperatur      | `temperature value` | WORD (2 byte) |
+| Zähler          | `Secure counter`    | WORD (2 byte) |
+
+### Eingänge (LOGO! Ausgänge)
+Über den Trigger Eingang kann die SPS eine neue Messwertaufnahme initiieren. Dazu muss der Trigger mindestens 250 ms gesetzt werden.
+
+| Beschreibung | Konfig. Name | Datentyp     |
+|:-------------|:-------------|:-------------|
+| Trigger      | `Trigger`    | BOOL (1 Bit) |
