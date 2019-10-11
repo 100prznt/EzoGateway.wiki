@@ -1,4 +1,4 @@
-Perform a new hardware measurement. The masdata can fetched with the `api\fetch` call.
+Perform a new hardware measurement. The measdata can fetched with the `api\fetch` call.
 
 ### URL
 /api/aqc
