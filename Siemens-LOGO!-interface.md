@@ -49,8 +49,10 @@ Neben den drei Messwerten (pH, Redox Potential, Temperatur) gibt das EzoGateway 
 | Zähler          | `Secure counter`    | WORD (2 byte) |
 
 ### Eingänge (LOGO! Ausgänge)
-Über den Trigger Eingang kann die SPS eine neue Messwertaufnahme initiieren. Dazu muss der Trigger mindestens 250 ms gesetzt werden.
+Über den Trigger Eingang kann die SPS eine neue Messwertaufnahme initiieren. Dazu muss der Trigger mindestens 250 ms auf `high` gesetzt werden.
 
 | Beschreibung | Konfig. Name | Datentyp     |
 |:-------------|:-------------|:-------------|
 | Trigger      | `Trigger`    | BOOL (1 Bit) |
+
+Neben der VM-Adresse ist die konkrete Bit-Position anzugeben. Die Parametrierung des "Digitalen Netzwerkausgangs" im LOGO! Programm sieht ebenfalls eine Adresse und Bit-Position vor.
