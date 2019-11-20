@@ -14,6 +14,7 @@
 # Bezugsquellen
 
 ## Whitebox Labs
+Schweizer Entwickler von Plattform-Lösungen für das Atlas Scientific Portfolio. Vertrieb über eigenen Web-Shop.
 * [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/)
 * [Atlas Scientific - EZO™ pH Circuit](https://www.whiteboxes.ch/shop/ezo-ph-circuit/)
 * [Atlas Scientific - EZO™ ORP Circuit](https://www.whiteboxes.ch/shop/ezo-orp-circuit/)
