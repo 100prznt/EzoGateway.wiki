@@ -13,4 +13,6 @@ Visual Studio ist auch in der Community Version eine sehr mächtige IDE, welche 
 * .NET desktop development
 * Universal Windows Platform development
 
+![Setup Visual Studio Community](https://github.com/100prznt/EzoGateway/blob/master/docu/setup_vsc/vs_packages.png)
+
 Nach Auswahl der beiden Pakete kann der Download und die Installation gestartet werden.
