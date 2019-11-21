@@ -6,4 +6,4 @@ Der Download erfolgt über einen Installer, welchem man auf der Visual Studio Do
 
 * [Downloads | IDE, Code und Team Foundation Server | Visual Studio](https://visualstudio.microsoft.com/de/downloads/)
 
-Auszuwählen ist der kostenlose Download unter dem **Community **Reiter.
+Auszuwählen ist der kostenlose Download unter dem **Community** Reiter.
