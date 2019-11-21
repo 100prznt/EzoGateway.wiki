@@ -23,6 +23,9 @@ Der Aufbau umfasst lediglich das Zusammenstecken von Raspberry Pi, [Tentacle T3]
 ## 4. Systemeinrichtung
 ### 4.1 Windows Installation abschließen
 ### 4.2 EzoGateway App übertragen
+#### 4.2.1 Fertig kompilierte App
+#### 4.2.2 Remote Debugging mit Visual Studio
+Da das initiale Einrichten der Toolchain leider nicht Trivial ist, gibt es hierzu eine seperate Wiki-Seite: [Setup Visual Studio](Setup-Visual-Studio)
 
 ## 5. EzoGateway einrichten
 ### 5.1 Hardware prüfen
