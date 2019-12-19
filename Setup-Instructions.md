@@ -29,7 +29,10 @@ Da das initiale Einrichten der Toolchain leider nicht Trivial ist, gibt es hierz
 
 [Setup Visual Studio](Setup-Visual-Studio)
 
-Nachdem Visual Studio installiert ist, wird das Projekt (Quellcode) benötigt. Das [Projekt-Repository](https://github.com/100prznt/EzoGateway/archive/master.zip) kann dazu direkt herunter geladen werden oder per "git clone" auf den eigenen Rechner übertragen werden.
+Nachdem Visual Studio installiert ist, wird das Projekt (Quellcode) benötigt. Das [Projekt-Repository](https://github.com/100prznt/EzoGateway/archive/master.zip) kann dazu direkt herunter geladen werden oder per "git clone" auf den eigenen Rechner übertragen werden.   
+Um verfügbare Aktualisierungen schnell beziehen zu können, ist das Clonen dem klassischem Download vorzuziehen. Das Vorgehen wird ebenfalls auf einer seperaten Wiki-Seite beschrieben:
+
+[Clone EzoGateway](Git-Clone-EzoGateway)
 
 ## 5. EzoGateway einrichten
 ### 5.1 Hardware prüfen
