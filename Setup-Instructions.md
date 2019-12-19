@@ -26,7 +26,9 @@ Der Aufbau umfasst lediglich das Zusammenstecken von Raspberry Pi, [Tentacle T3]
 #### 4.2.1 Fertig kompilierte App
 #### 4.2.2 Code selber kompilieren (mit Visual Studio)
 Da das initiale Einrichten der Toolchain leider nicht Trivial ist, gibt es hierzu eine seperate Wiki-Seite:
-   [Setup Visual Studio](Setup-Visual-Studio)
+
+[Setup Visual Studio](Setup-Visual-Studio)
+
 Nachdem Visual Studio installiert ist, wird das Projekt (Quellcode) benötigt. Das [Projekt-Repository](https://github.com/100prznt/EzoGateway/archive/master.zip) kann dazu direkt herunter geladen werden oder per "git clone" auf den eigenen Rechner übertragen werden.
 
 ## 5. EzoGateway einrichten
