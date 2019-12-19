@@ -36,7 +36,7 @@ Um verfügbare Aktualisierungen schnell beziehen zu können, ist das Clonen dem 
 
 [Clone EzoGateway](Git-Clone-EzoGateway)
 
-Nun kann die Projektmappe mit Visual Studio geöffnet werden ´EzoGateway/source/EzoGateway.sln´
+Nun kann die Projektmappe mit Visual Studio geöffnet werden `EzoGateway/source/EzoGateway.sln`
 
 ## 5. EzoGateway einrichten
 ### 5.1 Hardware prüfen
