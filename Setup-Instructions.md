@@ -23,7 +23,9 @@ Der Aufbau umfasst lediglich das Zusammenstecken von Raspberry Pi, [Tentacle T3]
 ## 4. Systemeinrichtung
 ### 4.1 Windows Installation abschließen
 ### 4.2 EzoGateway App übertragen
+Wahlweise 4.2.1 oder 4.2.2
 #### 4.2.1 Fertig kompilierte App
+TODO
 #### 4.2.2 Code selber kompilieren (mit Visual Studio)
 Da das initiale Einrichten der Toolchain leider nicht Trivial ist, gibt es hierzu eine seperate Wiki-Seite:
 
@@ -33,6 +35,8 @@ Nachdem Visual Studio installiert ist, wird das Projekt (Quellcode) benötigt. D
 Um verfügbare Aktualisierungen schnell beziehen zu können, ist das Clonen dem klassischem Download vorzuziehen. Das Vorgehen wird ebenfalls auf einer seperaten Wiki-Seite beschrieben:
 
 [Clone EzoGateway](Git-Clone-EzoGateway)
+
+Nun kann die Projektmappe mit Visual Studio geöffnet werden ´EzoGateway/source/EzoGateway.sln´
 
 ## 5. EzoGateway einrichten
 ### 5.1 Hardware prüfen
