@@ -17,10 +17,10 @@
 Schweizer Entwickler von Plattform-Lösungen für das Atlas Scientific Portfolio. Vertrieb über eigenen Web-Shop.
 * [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.whiteboxes.ch/shop/tentacle-t3-for-raspberry-pi/)
 * [Atlas Scientific - EZO™ pH Circuit](https://www.whiteboxes.ch/shop/ezo-ph-circuit/)
-* [Atlas Scientific - EZO™ ORP Circuit](https://www.whiteboxes.ch/shop/ezo-orp-circuit/)
+* [Atlas Scientific - EZO™ ORP Circuit](https://www.whiteboxes.ch/shop/ezo-orp/)
 * [Atlas Scientific - EZO™ RTD Circuit](https://www.whiteboxes.ch/shop/ezo-rtd-circuit/)
-* [Atlas Scientific - pH Probe](https://www.whiteboxes.ch/shop/ph-probe/)
-* [Atlas Scientific - ORP Probe](https://www.whiteboxes.ch/shop/orp-probe/)
+* [Atlas Scientific - Lab Grade pH Probe](https://www.whiteboxes.ch/shop/ph-probe/)
+* [Atlas Scientific - Lab Grade ORP Probe](https://www.whiteboxes.ch/shop/orp-probe/)
 * [Atlas Scientific - PT-1000 Temperature Probe with BNC](https://www.whiteboxes.ch/shop/pt-1000-temperature-probe-with-bnc/)
 * [Atlas Scientific - I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/)
 
