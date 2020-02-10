@@ -24,6 +24,9 @@ Schweizer Entwickler von Plattform-Lösungen für das Atlas Scientific Portfolio
 * [Atlas Scientific - PT-1000 Temperature Probe with BNC](https://www.whiteboxes.ch/shop/pt-1000-temperature-probe-with-bnc/)
 * [Atlas Scientific - I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/)
 
+Optional gibt es eine passendes Gehäuse für RaspberryPi und Tentacle T3.
+* [Whitebox B3 Project Enclosure](https://www.whiteboxes.ch/shop/b3/)
+
 ## EXP Tech
 Deutscher Onlineshop für Embedded Systems, SBC und Mikrocontroller
 * [Whitebox Labs - Tentacle T3 for Raspberry Pi](https://www.exp-tech.de/module/raspberry-pi/8141/tentacle-t3-fuer-raspberry-pi)
