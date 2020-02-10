@@ -1,6 +1,6 @@
 | Bezeichnung                     | Menge  | Info                                                |
 |:--------------------------------|-------:|:----------------------------------------------------|
-| Raspberry Pi 3B                 | 1      |                                                     |
+| Raspberry Pi 3B                 | 1      | Achtung: die 3B+ Version ist nicht kompatibel       |
 | Micro SD Speicherkarte          | 1      | 16 GB, Kompatibel mit Windows 10 IoT                |
 | USB Netzteil                    | 1      | 5V, 2A                                              |
 | Tentacle T3 (EZO™ HAT)          | 1      | Raspberry Pi HAT für 3 EZO™ Module                  |
@@ -25,7 +25,7 @@ Schweizer Entwickler von Plattform-Lösungen für das Atlas Scientific Portfolio
 * [Atlas Scientific - I2C Toggler](https://www.whiteboxes.ch/shop/i2c-toggler/)
 
 Optional gibt es eine passendes Gehäuse für RaspberryPi und Tentacle T3.
-* [Whitebox B3 Project Enclosure](https://www.whiteboxes.ch/shop/b3/)
+* [Whitebox B3 Project Enclosure](https://www.whiteboxes.ch/shop/b3/) Achtung: benötigt wird die Version für RaspberryPi 2/3
 
 ## EXP Tech
 Deutscher Onlineshop für Embedded Systems, SBC und Mikrocontroller
