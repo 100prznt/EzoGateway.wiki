@@ -25,7 +25,16 @@ Der Aufbau umfasst lediglich das Zusammenstecken von Raspberry Pi, [Tentacle T3]
 ### 4.2 EzoGateway App übertragen
 Wahlweise 4.2.1 oder 4.2.2
 #### 4.2.1 Fertig kompilierte App
-TODO
+
+1. Herunterladen des aktuelle Releases, aus dem [Release Feed](https://github.com/100prznt/EzoGateway/releases/latest) (Benötigt wird die \*.appx Datei welche man unter __Assets__ findet)
+2. Das __Windows Device Portal__ öffnen, erreichbar ist das Portal standardmäßig unter Port 8080 (`http://<IP des RaspberryPi>:8080/`)
+3. Wechsel zu __Apps__ -> __Apps Manager__
+4. Auswahl des in Schritt 1 heruntergeladenen App Paketes (\*.appx) durch einen Klick auf __Install__ wird die Installation gestartet. __Achtung!__ Vor der Installation muss eine ggf. noch laufende EzoGateway App __gestoppt und deinstalliert__ werden.
+5. Markieren der EzoGateway App als standard __Startup__ App (Es kann sein, dass man erst die __Apps manager__ Seite einmal neu laden muss, damit die EzoGateway App in der Liste auftaucht)
+6. Wenn die EzoGateway App nicht schon automatisch gestartet wurde, lässt sich der Start manuell über __Action__ -> __Start__ initiieren
+7. Ein paar Sekunden warten und zur __EzoGateway - Settings__ Seite gehen, diese wird unter der Adresse `http://<IP des RaspberryPi>:591/web/sys/config.html` erreicht
+8. Gewünschte Einstellungen übernehmen and enjoy... :rocket:
+
 #### 4.2.2 Code selber kompilieren (mit Visual Studio)
 Da das initiale Einrichten der Toolchain leider nicht Trivial ist, gibt es hierzu eine seperate Wiki-Seite:
 
