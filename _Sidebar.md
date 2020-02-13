@@ -1,8 +1,7 @@
 ## German Articles
-#### [Anleitung zur Einrichtung](Setup-Instructions)
+* [Anleitung zur Einrichtung](Setup-Instructions)
 
-## General Articles (English)
-
+## General Articles
 ### Hardware
   * [Partlist](Partlist)
   * [Setup](Setup-Instructions)
