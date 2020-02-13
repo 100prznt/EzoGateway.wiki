@@ -1,5 +1,6 @@
 ## German Articles
 * [Anleitung zur Einrichtung](Setup-Instructions)
+* [Stückliste](St%C3%BCckliste)
 
 
 ## General Articles
