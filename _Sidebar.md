@@ -1,4 +1,4 @@
-### [Setup Instructions](Anleitung zur Einrichtung (deu))
+### [Setup Instructions](Anleitung zur Einrichtung)
 
 ### Hardware
   * [Partlist](Partlist)
