@@ -2,7 +2,7 @@
 
 ### Hardware
   * [Partlist](Partlist)
-  * [Setup](Setup)
+  * [Setup](Setup-Instructions)
 ### Software
   * [Prepare Windows](Prepare-Windows)
   * [Install](Install-EzoGateway)
