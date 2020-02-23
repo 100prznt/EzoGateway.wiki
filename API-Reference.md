@@ -2,7 +2,7 @@
 |--------------------------------------------|--------|--------------------|
 |`http://<IP address>/api/acq`               |GET     |Acquire measurement |
 |`http://<IP address>/api/fetch`             |GET     |Fetch measdata      |
-|[`http://<IP address>/api/sensor<sensor id>/live`](Sensor-Live) |GET     |Get current sensor meas value     |
+|[`http://<IP address>/api/sensor<sensor id>/live`](Sensor-Live) |GET     |Get plain live data from the sensor |
 |`http://<IP address>/api/sensors`           |GET     |Get sensor info     |
 |`http://<IP address>/api/paths`             |GET     |Get system paths     |
 |`http://<IP address>/api/config`            |GET     |Get system config     |
