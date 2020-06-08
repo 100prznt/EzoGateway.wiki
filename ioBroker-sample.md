@@ -1,0 +1,20 @@
+## Objects
+Define a new device (e.g. "EzoGateway") with 3 states for the measvalues:
+![ioBroker objects](docu/ioBrokerImplementation/objects.png)
+
+## Script
+Create a new script:
+`const url = 'http://<EzoGateway IP>/api/fetch';
+const idTemp = '0_userdata.0.EzoGateway.Temperatur';
+const idPH = '0_userdata.0.EzoGateway.pH_Wert';
+const idRedox = '0_userdata.0.EzoGateway.Redox_Potential';
+ 
+
+schedule('* * * * *', function() { // jede Minute
+    request(url, function(error, response, result) {
+        let obj = JSON.parse(result);
+        setState(idTemp, obj['1'].Value, true);
+        setState(idPH, obj['2'].Value, true);
+        setState(idRedox, obj['3'].Value, true);
+    });
+});`
