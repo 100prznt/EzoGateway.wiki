@@ -1,5 +1,7 @@
 ## Objects
-Define a new device (e.g. "EzoGateway") with 3 states for the measvalues:
+Define a new device (e.g. "EzoGateway") with 3 states for the measvalues
+
+### Sample
 ![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/objects.png)
 
 ## Script
