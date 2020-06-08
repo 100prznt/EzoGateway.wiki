@@ -1,6 +1,6 @@
 ## Objects
 Define a new device (e.g. "EzoGateway") with 3 states for the measvalues:
-!(ioBroker objects)[docu/ioBrokerImplementation/objects.png]
+![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/objects.png)
 
 ## Script
 Create a new script:
