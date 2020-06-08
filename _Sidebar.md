@@ -25,3 +25,6 @@
   * [Acquire Measurement](Acquire-new-Measdata)
   * [Fetch Measdata](Fetch-Measdata)
   * [Configuration](Configuration)
+
+### Implementation samples
+  * [ioBroker](ioBroker-sample)
