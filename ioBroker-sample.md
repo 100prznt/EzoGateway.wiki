@@ -6,7 +6,7 @@ Device and state tree:
 ![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/objects.png)
 
 State settings:
-![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/state_details.png)
+![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/state_detail.png)
 
 ## Script
 Create a new script:
