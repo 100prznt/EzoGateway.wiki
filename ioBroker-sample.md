@@ -19,7 +19,7 @@ const idPH = '0_userdata.0.EzoGateway.pH_Wert';
 const idRedox = '0_userdata.0.EzoGateway.Redox_Potential';
  
 
-schedule('* * * * *', function() { // jede Minute
+schedule('* * * * *', function() { //every minute
     request(url, function(error, response, result) {
         let obj = JSON.parse(result);
         setState(idTemp, obj['1'].Value, true);
