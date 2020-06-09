@@ -28,5 +28,5 @@ schedule('* * * * *', function() { // jede Minute
     });
 });
 ```
-Many thanks to [paul53](https://forum.iobroker.net/user/paul53), for posting the script in ioBroker Fourm.
+Many thanks to [paul53](https://forum.iobroker.net/user/paul53), for posting the script in ioBroker fourm.
 * [RE: EZOGateway; Watermonitoring](https://forum.iobroker.net/post/445967)
