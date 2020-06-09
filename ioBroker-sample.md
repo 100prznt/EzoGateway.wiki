@@ -30,3 +30,7 @@ schedule('* * * * *', function() { // jede Minute
 ```
 Many thanks to [paul53](https://forum.iobroker.net/user/paul53), for posting the script in ioBroker fourm.
 * [RE: EZOGateway; Watermonitoring](https://forum.iobroker.net/post/445967)
+
+## Setup EzoGateway
+Please note that the Cyclic Updater must be activated in the EzoGateway, otherwise the measured values would only be updated by trigger:
+![Cyclic updater](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/cyclic_updater.png)
