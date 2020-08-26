@@ -21,5 +21,5 @@ Nachdem die entsprechende Seite zur Kalibrierung aufgerufen wurde ist wie folgt 
 5. Im *Continuos Reading* Fenster den aktuellen Messwert beobachten.
 6. Sobald der aktuelle Messwert eingeschwungen ist (keine signifikante Veränderung zwischen den Messwerten), kann der Stützpunkt mit dem Button *Apply Calibration* übernommen werden.
 
-Hinweis
+#### Hinweis
 Es wird nur ein Stützpunkt unterstützt, man kann also nicht mehrere Punkte für verschiedene Referenzlösungen hinterlegen.
