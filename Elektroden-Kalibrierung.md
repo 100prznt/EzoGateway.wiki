@@ -19,7 +19,18 @@ Nachdem die entsprechende Seite zur Kalibrierung aufgerufen wurde ist wie folgt 
 3. Gereinigte Elektrode in die entsprechende Referenzlösung eintauchen.
 4. Wert der Referenzlösung im Feld *Reference Value in mV* eintragen.
 5. Im *Continuos Reading* Fenster den aktuellen Messwert beobachten.
-6. Sobald der aktuelle Messwert eingeschwungen ist (keine signifikante Veränderung zwischen den Messwerten), kann der Stützpunkt mit dem Button *Apply Calibration* übernommen werden.
+6. Sobald der aktuelle Messwert eingeschwungen ist (keine signifikante Veränderung zwischen den Messwerten), kann der Stützpunkt mit dem Button *Apply Calibration* gesetzt werden.
 
 #### Hinweis
-Es wird nur ein Stützpunkt unterstützt, man kann also nicht mehrere Punkte für verschiedene Referenzlösungen hinterlegen.
+Es wird nur ein Stützpunkt (Offsetkalibrierung) unterstützt, man kann also nicht mehrere Punkte für verschiedene Referenzlösungen hinterlegen.
+
+## Temperaturfühler
+
+1. Aufruf der Kalibrierung: `http://<IP EzoGateway>/web/cal/rtd.html`
+2. Löschen der alten Kalibrierung mit dem Button *Clear Calibration*
+3. Temperaturfühler auf Referenztemperatur bringen oder den aktuellen Temperaturwert mit einer geeigneten Referenz ermitteln.
+4. Referenztemperatur im Feld *Reference Value in `<Konfigurierte Einheit>`* eintragen.
+5. Nachdem sicher gestellt ist, dass der Temperaturmesswert eingeschwungen ist, kann der Stützpunkt mit dem Button *Apply Calibration* gesetzt werden.
+
+#### Hinweis
+Es wird nur ein Stützpunkt (Offsetkalibrierung) unterstützt, man kann also nicht mehrere Punkte für verschiedene Temperaturen hinterlegen.
