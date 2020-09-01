@@ -50,6 +50,6 @@ Nun kann die Projektmappe mit Visual Studio geöffnet werden `EzoGateway/source/
 ## 5. EzoGateway einrichten
 ### 5.1 Hardware prüfen
 Um sicher zustellen das die EZO Module ordnungsgemäß kommunizieren ist ein Verbindungstest durchzuführen. Hierzu reicht es die "Sensor Übersicht" der Web Oberfläche aufzurufen.
-- URL: `http://<EzoGateway IP>:591/web/sys/sensors.html` (<EzoGateway IP> ist durch die IP Adresse des EzoGateway zu ersetzen.)
+- URL: `http://<EzoGateway IP>/web/sys/sensors.html` (<EzoGateway IP> ist durch die IP Adresse des EzoGateway zu ersetzen.)
 ### 5.2 Sensoren kalibrieren
 TODO!
