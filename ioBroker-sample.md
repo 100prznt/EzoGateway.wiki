@@ -50,7 +50,7 @@ schedule('* * * * *', function() { //every minute
     }
     catch (error)
     {
-        console.error('Error fetching data:', error);
+        log(exMsg, 'error');
     }
 });
 ```
